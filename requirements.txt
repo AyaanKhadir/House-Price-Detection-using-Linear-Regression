@@ -1,3 +1,5 @@
 gradio
 numpy
+pandas
+plotly
 scikit-learn
